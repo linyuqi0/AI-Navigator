@@ -48,7 +48,7 @@ export interface MCP {
   url: string;
   category: string;
   tags: string[];
-  rating: number;
+  rating?: number;
   updatedAt: string;
   features: string[];
   seoTitle: string;

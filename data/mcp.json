@@ -395,5 +395,27 @@
     ],
     "rating": 4.4,
     "views": 12000
+  },
+  {
+    "id": "maestro-mcp",
+    "name": "Maestro MCP",
+    "logo": "https://avatars.githubusercontent.com/u/156096448?v=4",
+    "description": "从简报生成带旁白和字幕的视频草稿，支持用原任务 ID 查询渲染状态与成片。MIT 连接器，托管服务按量计费。",
+    "url": "https://github.com/AceDataCloud/MaestroMCP",
+    "category": "design-tools",
+    "tags": [
+      "视频制作",
+      "旁白",
+      "字幕",
+      "MCP"
+    ],
+    "updatedAt": "2026-12-21",
+    "features": [
+      "按简报生成旁白与字幕",
+      "用原任务 ID 查回渲染结果",
+      "复用已有项目进行修改"
+    ],
+    "seoTitle": "Maestro MCP - 视频旁白与字幕 | AI Navigator Pro",
+    "seoDescription": "Maestro MCP 用于生成带旁白和字幕的视频草稿，支持用任务 ID 查询渲染状态。"
   }
 ]

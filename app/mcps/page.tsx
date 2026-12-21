@@ -62,7 +62,7 @@ export default function MCPPage() {
         result.sort((a, b) => (b.views || 0) - (a.views || 0));
         break;
       case "rating":
-        result.sort((a, b) => b.rating - a.rating);
+        result.sort((a, b) => (b.rating ?? 0) - (a.rating ?? 0));
         break;
       case "newest":
         result.sort(
