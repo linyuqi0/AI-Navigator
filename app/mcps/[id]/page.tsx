@@ -85,7 +85,7 @@ export default function MCPDetailPage({ params }: MCPPageProps) {
               <div className="flex items-center gap-4 mt-3">
                 <div className="flex items-center gap-1">
                   <Star className="h-5 w-5 fill-morandi-sand text-morandi-sand" />
-                  <span className="font-semibold">{mcp.rating}</span>
+                  <span className="font-semibold">{mcp.rating ?? "暂无评分"}</span>
                 </div>
                 <div className="flex items-center gap-1 text-muted-foreground">
                   <Eye className="h-4 w-4" />

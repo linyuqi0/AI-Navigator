@@ -109,7 +109,7 @@ export function MCPCard({ mcp, className }: MCPCardProps) {
         <div className="flex items-center gap-3 text-xs text-muted-foreground">
           <div className="flex items-center gap-1">
             <Star className="h-3.5 w-3.5 fill-morandi-sand text-morandi-sand" />
-            <span className="font-medium text-foreground">{mcp.rating}</span>
+            <span className="font-medium text-foreground">{mcp.rating ?? "暂无评分"}</span>
           </div>
           <div className="flex items-center gap-1">
             <Globe className="h-3.5 w-3.5" />
